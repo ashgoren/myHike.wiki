@@ -1,6 +1,4 @@
-# myHike Schema
-
-## Instructions
+# Instructions
 1. Visit [WWW SQL Designer](http://ondras.zarovi.cz/sql/demo/)
 1. Click "Save/Load"
 1. Paste current XML into "Input/Output"
@@ -11,7 +9,7 @@
 1. Copy newly generated XML from "Input/Output"
 1. Update XML file below with the latest data
 
-## Current Schema
+# Current Schema
 ```
 <?xml version="1.0" encoding="utf-8" ?>
 <!-- SQL XML created by WWW SQL Designer, http://code.google.com/p/wwwsqldesigner/ -->
