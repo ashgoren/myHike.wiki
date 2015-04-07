@@ -1,1 +1,1 @@
-Welcome to the myHike wiki!
+[myHike Schema](https://gist.github.com/zulaica/c691a699f1cf2d573f98)
