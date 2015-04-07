@@ -1,7 +1,7 @@
 # myHike Schema
 
 ## Instructions
-1. Visit WWW SQL Designer
+1. Visit [WWW SQL Designer](http://ondras.zarovi.cz/sql/demo/)
 1. Click "Save/Load"
 1. Paste current XML into "Input/Output"
 1. Click "Load XML"
