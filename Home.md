@@ -5,7 +5,8 @@
 1. Click "Save/Load"
 1. Paste current XML into "Input/Output"
 1. Click "Load XML"
-1. Make any adjustments necessary.
+1. Close modal and make any adjustments necessary.
+1. Click "Save/Load"
 1. Click "Save XML"
 1. Copy newly generated XML from "Input/Output"
 1. Update XML file below with the latest data
